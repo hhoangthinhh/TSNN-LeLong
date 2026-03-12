@@ -1,0 +1,17 @@
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\bin\Debug\net8.0-windows\TSNN-LeLong.exe
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\bin\Debug\net8.0-windows\TSNN-LeLong.deps.json
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\bin\Debug\net8.0-windows\TSNN-LeLong.runtimeconfig.json
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\bin\Debug\net8.0-windows\TSNN-LeLong.dll
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\bin\Debug\net8.0-windows\TSNN-LeLong.pdb
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN-LeLong.csproj.GenerateResource.cache
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN-LeLong.GeneratedMSBuildEditorConfig.editorconfig
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN-LeLong.AssemblyInfoInputs.cache
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN-LeLong.AssemblyInfo.cs
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN-LeLong.csproj.CoreCompileInputs.cache
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN-LeLong.dll
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\refint\TSNN-LeLong.dll
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN-LeLong.pdb
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN-LeLong.genruntimeconfig.cache
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\ref\TSNN-LeLong.dll
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN_LeLong.Properties.Resources.resources
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN_LeLong.View.HomePage.resources
