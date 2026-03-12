@@ -40,7 +40,7 @@
             dataGridView1 = new DataGridView();
             boPhan = new DataGridViewTextBoxColumn();
             Xuong = new DataGridViewTextBoxColumn();
-            SoMay = new DataGridViewTextBoxColumn();
+            colMachineID = new DataGridViewTextBoxColumn();
             NgayThayCayChi = new DataGridViewTextBoxColumn();
             NgayToiHan = new DataGridViewTextBoxColumn();
             NgayThayOngChi = new DataGridViewTextBoxColumn();
@@ -190,7 +190,7 @@
             // 
             dataGridView1.BackgroundColor = SystemColors.ControlLight;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { boPhan, Xuong, SoMay, NgayThayCayChi, NgayToiHan, NgayThayOngChi, NgayToiHan2 });
+            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { boPhan, Xuong, colMachineID, NgayThayCayChi, NgayToiHan, NgayThayOngChi, NgayToiHan2 });
             dataGridView1.Dock = DockStyle.Fill;
             dataGridView1.Location = new Point(0, 72);
             dataGridView1.Name = "dataGridView1";
@@ -214,13 +214,13 @@
             Xuong.Name = "Xuong";
             Xuong.ReadOnly = true;
             // 
-            // SoMay
+            // colMachineID
             // 
-            SoMay.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            SoMay.HeaderText = "機台編號 Số máy";
-            SoMay.MinimumWidth = 6;
-            SoMay.Name = "SoMay";
-            SoMay.ReadOnly = true;
+            colMachineID.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colMachineID.HeaderText = "機台編號 Số máy";
+            colMachineID.MinimumWidth = 6;
+            colMachineID.Name = "colMachineID";
+            colMachineID.ReadOnly = true;
             // 
             // NgayThayCayChi
             // 
@@ -353,6 +353,7 @@
             Name = "ListDetail";
             Text = "ListDetail";
             WindowState = FormWindowState.Maximized;
+            Load += ListDetail_Load;
             tableLayoutPanel1.ResumeLayout(false);
             tableLayoutPanel2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
@@ -389,7 +390,7 @@
         private DataGridView dataGridView1;
         private DataGridViewTextBoxColumn boPhan;
         private DataGridViewTextBoxColumn Xuong;
-        private DataGridViewTextBoxColumn SoMay;
+        private DataGridViewTextBoxColumn colMachineID;
         private DataGridViewTextBoxColumn NgayThayCayChi;
         private DataGridViewTextBoxColumn NgayToiHan;
         private DataGridViewTextBoxColumn NgayThayOngChi;

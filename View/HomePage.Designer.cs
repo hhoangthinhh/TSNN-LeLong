@@ -439,6 +439,7 @@
             FormBorderStyle = FormBorderStyle.FixedToolWindow;
             Name = "HomePage";
             Text = "HomePage";
+            WindowState = FormWindowState.Maximized;
             panel1.ResumeLayout(false);
             tableLayoutPanel1.ResumeLayout(false);
             tableLayoutPanel2.ResumeLayout(false);

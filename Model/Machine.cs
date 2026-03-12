@@ -1,0 +1,23 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TSNN_LeLong.Model
+{
+    internal class Machine
+    {
+        public string MachineID { get; set; }
+
+        public string MachineName { get; set; }
+
+        public int ChargingRodTypeID { get; set; }
+
+        public string Loca { get; set; }
+
+        public int Sta { get; set; }
+
+        public string Descript { get; set; }
+    }
+}
