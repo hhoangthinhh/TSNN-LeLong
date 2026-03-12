@@ -50,11 +50,11 @@
             panel7 = new Panel();
             panel6 = new Panel();
             tableLayoutPanel5 = new TableLayoutPanel();
-            button1 = new Button();
-            button2 = new Button();
-            button3 = new Button();
-            button4 = new Button();
-            textBox1 = new TextBox();
+            btnListDetail = new Button();
+            btnFilter = new Button();
+            btnSearch = new Button();
+            btnReload = new Button();
+            txtSearch = new TextBox();
             panel1.SuspendLayout();
             tableLayoutPanel1.SuspendLayout();
             tableLayoutPanel2.SuspendLayout();
@@ -343,11 +343,11 @@
             tableLayoutPanel5.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 13.8747883F));
             tableLayoutPanel5.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 8.629441F));
             tableLayoutPanel5.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 100F));
-            tableLayoutPanel5.Controls.Add(button1, 1, 1);
-            tableLayoutPanel5.Controls.Add(button2, 2, 1);
-            tableLayoutPanel5.Controls.Add(button3, 5, 1);
-            tableLayoutPanel5.Controls.Add(button4, 6, 1);
-            tableLayoutPanel5.Controls.Add(textBox1, 4, 1);
+            tableLayoutPanel5.Controls.Add(btnListDetail, 1, 1);
+            tableLayoutPanel5.Controls.Add(btnFilter, 2, 1);
+            tableLayoutPanel5.Controls.Add(btnSearch, 5, 1);
+            tableLayoutPanel5.Controls.Add(btnReload, 6, 1);
+            tableLayoutPanel5.Controls.Add(txtSearch, 4, 1);
             tableLayoutPanel5.Dock = DockStyle.Fill;
             tableLayoutPanel5.Location = new Point(0, 0);
             tableLayoutPanel5.Name = "tableLayoutPanel5";
@@ -358,75 +358,75 @@
             tableLayoutPanel5.Size = new Size(776, 68);
             tableLayoutPanel5.TabIndex = 0;
             // 
-            // button1
+            // btnListDetail
             // 
-            button1.BackColor = SystemColors.Control;
-            button1.Dock = DockStyle.Fill;
-            button1.FlatAppearance.BorderSize = 0;
-            button1.FlatStyle = FlatStyle.Popup;
-            button1.Font = new Font("Arial", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 163);
-            button1.Location = new Point(105, 15);
-            button1.Margin = new Padding(5);
-            button1.Name = "button1";
-            button1.Size = new Size(132, 40);
-            button1.TabIndex = 0;
-            button1.Text = "明細表 Danh sách chi tiết";
-            button1.UseVisualStyleBackColor = false;
+            btnListDetail.BackColor = SystemColors.Control;
+            btnListDetail.Dock = DockStyle.Fill;
+            btnListDetail.FlatAppearance.BorderSize = 0;
+            btnListDetail.FlatStyle = FlatStyle.Popup;
+            btnListDetail.Font = new Font("Arial", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 163);
+            btnListDetail.Location = new Point(105, 15);
+            btnListDetail.Margin = new Padding(5);
+            btnListDetail.Name = "btnListDetail";
+            btnListDetail.Size = new Size(132, 40);
+            btnListDetail.TabIndex = 0;
+            btnListDetail.Text = "明細表 Danh sách chi tiết";
+            btnListDetail.UseVisualStyleBackColor = false;
             // 
-            // button2
+            // btnFilter
             // 
-            button2.BackColor = SystemColors.Control;
-            button2.Dock = DockStyle.Fill;
-            button2.FlatAppearance.BorderSize = 0;
-            button2.FlatStyle = FlatStyle.Popup;
-            button2.Font = new Font("Arial", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 163);
-            button2.Location = new Point(247, 15);
-            button2.Margin = new Padding(5);
-            button2.Name = "button2";
-            button2.Size = new Size(71, 40);
-            button2.TabIndex = 1;
-            button2.Text = "篩選 Lọc";
-            button2.UseVisualStyleBackColor = false;
+            btnFilter.BackColor = SystemColors.Control;
+            btnFilter.Dock = DockStyle.Fill;
+            btnFilter.FlatAppearance.BorderSize = 0;
+            btnFilter.FlatStyle = FlatStyle.Popup;
+            btnFilter.Font = new Font("Arial", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 163);
+            btnFilter.Location = new Point(247, 15);
+            btnFilter.Margin = new Padding(5);
+            btnFilter.Name = "btnFilter";
+            btnFilter.Size = new Size(71, 40);
+            btnFilter.TabIndex = 1;
+            btnFilter.Text = "篩選 Lọc";
+            btnFilter.UseVisualStyleBackColor = false;
             // 
-            // button3
+            // btnSearch
             // 
-            button3.BackColor = SystemColors.Control;
-            button3.Dock = DockStyle.Fill;
-            button3.FlatAppearance.BorderSize = 0;
-            button3.FlatStyle = FlatStyle.Popup;
-            button3.Font = new Font("Arial", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 163);
-            button3.Location = new Point(550, 15);
-            button3.Margin = new Padding(5);
-            button3.Name = "button3";
-            button3.Size = new Size(69, 40);
-            button3.TabIndex = 2;
-            button3.Text = "搜尋 Tìm";
-            button3.UseVisualStyleBackColor = false;
+            btnSearch.BackColor = SystemColors.Control;
+            btnSearch.Dock = DockStyle.Fill;
+            btnSearch.FlatAppearance.BorderSize = 0;
+            btnSearch.FlatStyle = FlatStyle.Popup;
+            btnSearch.Font = new Font("Arial", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 163);
+            btnSearch.Location = new Point(550, 15);
+            btnSearch.Margin = new Padding(5);
+            btnSearch.Name = "btnSearch";
+            btnSearch.Size = new Size(69, 40);
+            btnSearch.TabIndex = 2;
+            btnSearch.Text = "搜尋 Tìm";
+            btnSearch.UseVisualStyleBackColor = false;
             // 
-            // button4
+            // btnReload
             // 
-            button4.BackColor = SystemColors.Control;
-            button4.Dock = DockStyle.Fill;
-            button4.FlatAppearance.BorderSize = 0;
-            button4.FlatStyle = FlatStyle.Popup;
-            button4.Font = new Font("Segoe UI", 13F);
-            button4.Image = Properties.Resources.image_3;
-            button4.Location = new Point(629, 15);
-            button4.Margin = new Padding(5);
-            button4.Name = "button4";
-            button4.Size = new Size(39, 40);
-            button4.TabIndex = 3;
-            button4.UseVisualStyleBackColor = false;
+            btnReload.BackColor = SystemColors.Control;
+            btnReload.Dock = DockStyle.Fill;
+            btnReload.FlatAppearance.BorderSize = 0;
+            btnReload.FlatStyle = FlatStyle.Popup;
+            btnReload.Font = new Font("Segoe UI", 13F);
+            btnReload.Image = Properties.Resources.image_3;
+            btnReload.Location = new Point(629, 15);
+            btnReload.Margin = new Padding(5);
+            btnReload.Name = "btnReload";
+            btnReload.Size = new Size(39, 40);
+            btnReload.TabIndex = 3;
+            btnReload.UseVisualStyleBackColor = false;
             // 
-            // textBox1
+            // txtSearch
             // 
-            textBox1.BackColor = SystemColors.Control;
-            textBox1.Dock = DockStyle.Fill;
-            textBox1.Font = new Font("Segoe UI", 15F, FontStyle.Regular, GraphicsUnit.Point, 163);
-            textBox1.Location = new Point(361, 13);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(181, 41);
-            textBox1.TabIndex = 4;
+            txtSearch.BackColor = SystemColors.Control;
+            txtSearch.Dock = DockStyle.Fill;
+            txtSearch.Font = new Font("Segoe UI", 15F, FontStyle.Regular, GraphicsUnit.Point, 163);
+            txtSearch.Location = new Point(361, 13);
+            txtSearch.Name = "txtSearch";
+            txtSearch.Size = new Size(181, 41);
+            txtSearch.TabIndex = 4;
             // 
             // HomePage
             // 
@@ -436,6 +436,7 @@
             Controls.Add(panel3);
             Controls.Add(panel2);
             Controls.Add(panel1);
+            FormBorderStyle = FormBorderStyle.FixedToolWindow;
             Name = "HomePage";
             Text = "HomePage";
             panel1.ResumeLayout(false);
@@ -478,11 +479,11 @@
         private Panel panel9;
         private Panel panel8;
         private TableLayoutPanel tableLayoutPanel5;
-        private Button button1;
-        private Button button2;
-        private Button button3;
-        private Button button4;
-        private TextBox textBox1;
+        private Button btnListDetail;
+        private Button btnFilter;
+        private Button btnSearch;
+        private Button btnReload;
+        private TextBox txtSearch;
         private Label label1;
         private Label label6;
     }

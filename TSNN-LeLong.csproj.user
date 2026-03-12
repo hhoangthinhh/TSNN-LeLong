@@ -4,5 +4,11 @@
     <Compile Update="View\HomePage.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="View\ListDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="View\UpdateChagerInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
 </Project>

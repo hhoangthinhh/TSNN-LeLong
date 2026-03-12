@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TSNN-LeLong")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38b0e27dbfe63ce2b2e3c5e114af51ef4632342c")]
 [assembly: System.Reflection.AssemblyProductAttribute("TSNN-LeLong")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TSNN-LeLong")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

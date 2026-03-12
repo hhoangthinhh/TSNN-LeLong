@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|d:\\university\\subjects\\hk2 25-26\\tsnn\\tsnn-lelong\\view\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|solutionrelative:view\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|d:\\university\\subjects\\hk2 25-26\\tsnn\\tsnn-lelong\\view\\listdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|solutionrelative:view\\listdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|d:\\university\\subjects\\hk2 25-26\\tsnn\\tsnn-lelong\\view\\homepage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|solutionrelative:view\\homepage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|d:\\university\\subjects\\hk2 25-26\\tsnn\\tsnn-lelong\\view\\updatechagerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|solutionrelative:view\\updatechagerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|d:\\university\\subjects\\hk2 25-26\\tsnn\\tsnn-lelong\\view\\updatechagerinfo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|solutionrelative:view\\updatechagerinfo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|d:\\university\\subjects\\hk2 25-26\\tsnn\\tsnn-lelong\\view\\updatechagerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|solutionrelative:view\\updatechagerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|d:\\university\\subjects\\hk2 25-26\\tsnn\\tsnn-lelong\\view\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|solutionrelative:view\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|d:\\university\\subjects\\hk2 25-26\\tsnn\\tsnn-lelong\\view\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,6 +29,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|d:\\university\\subjects\\hk2 25-26\\tsnn\\tsnn-lelong\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|d:\\university\\subjects\\hk2 25-26\\tsnn\\tsnn-lelong\\view\\homepage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{954BD210-0D79-4E21-8DCC-270A21CFF223}|TSNN-LeLong.csproj|solutionrelative:view\\homepage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,37 +42,53 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "HomePage.Designer.cs",
-              "DocumentMoniker": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\HomePage.Designer.cs",
-              "RelativeDocumentMoniker": "View\\HomePage.Designer.cs",
-              "ToolTip": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\HomePage.Designer.cs",
-              "RelativeToolTip": "View\\HomePage.Designer.cs",
-              "ViewState": "AgIAAJAAAAAAAAAAAAD4v7UAAAAPAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "ListDetail.cs [Design]",
+              "DocumentMoniker": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\ListDetail.cs",
+              "RelativeDocumentMoniker": "View\\ListDetail.cs",
+              "ToolTip": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\ListDetail.cs [Design]",
+              "RelativeToolTip": "View\\ListDetail.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T04:16:14.964Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-12T06:58:01.467Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "HomePage.cs",
-              "DocumentMoniker": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\HomePage.cs",
-              "RelativeDocumentMoniker": "View\\HomePage.cs",
-              "ToolTip": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\HomePage.cs",
-              "RelativeToolTip": "View\\HomePage.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAQwBQAAAABAAAAAAAAAA==",
+              "Title": "UpdateChagerInfo.Designer.cs",
+              "DocumentMoniker": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\UpdateChagerInfo.Designer.cs",
+              "RelativeDocumentMoniker": "View\\UpdateChagerInfo.Designer.cs",
+              "ToolTip": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\UpdateChagerInfo.Designer.cs",
+              "RelativeToolTip": "View\\UpdateChagerInfo.Designer.cs",
+              "ViewState": "AgIAAC8CAAAAAAAAAAD4vzQCAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T04:11:24.839Z",
+              "WhenOpened": "2026-03-12T08:51:36.825Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "UpdateChagerInfo.cs [Design]",
+              "DocumentMoniker": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\UpdateChagerInfo.cs",
+              "RelativeDocumentMoniker": "View\\UpdateChagerInfo.cs",
+              "ToolTip": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\UpdateChagerInfo.cs [Design]",
+              "RelativeToolTip": "View\\UpdateChagerInfo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T07:36:32.598Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "HomePage.cs [Design]",
               "DocumentMoniker": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\HomePage.cs",
               "RelativeDocumentMoniker": "View\\HomePage.cs",
@@ -69,6 +101,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "UpdateChagerInfo.cs",
+              "DocumentMoniker": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\UpdateChagerInfo.cs",
+              "RelativeDocumentMoniker": "View\\UpdateChagerInfo.cs",
+              "ToolTip": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\UpdateChagerInfo.cs",
+              "RelativeToolTip": "View\\UpdateChagerInfo.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T08:37:14.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomePage.cs",
+              "DocumentMoniker": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\HomePage.cs",
+              "RelativeDocumentMoniker": "View\\HomePage.cs",
+              "ToolTip": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\HomePage.cs",
+              "RelativeToolTip": "View\\HomePage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T04:11:24.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -76,7 +134,21 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-12T01:26:20.925Z"
+              "WhenOpened": "2026-03-12T01:26:20.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomePage.Designer.cs",
+              "DocumentMoniker": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\HomePage.Designer.cs",
+              "RelativeDocumentMoniker": "View\\HomePage.Designer.cs",
+              "ToolTip": "D:\\University\\Subjects\\HK2 25-26\\TSNN\\TSNN-LeLong\\View\\HomePage.Designer.cs",
+              "RelativeToolTip": "View\\HomePage.Designer.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAD4v7UAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T04:16:14.964Z",
+              "EditorCaption": ""
             }
           ]
         }
