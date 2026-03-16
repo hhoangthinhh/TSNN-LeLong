@@ -40,21 +40,25 @@
             panel4 = new Panel();
             tableLayoutPanel4 = new TableLayoutPanel();
             panel10 = new Panel();
+            lblNormal = new Label();
             panel9 = new Panel();
+            lblWarning = new Label();
             label3 = new Label();
             label4 = new Label();
             label5 = new Label();
             panel8 = new Panel();
+            lblOverWarning = new Label();
             panel3 = new Panel();
             panel5 = new Panel();
             panel7 = new Panel();
+            flowLayoutPanel1 = new FlowLayoutPanel();
             panel6 = new Panel();
             tableLayoutPanel5 = new TableLayoutPanel();
             btnListDetail = new Button();
-            btnFilter = new Button();
             btnSearch = new Button();
             btnReload = new Button();
             txtSearch = new TextBox();
+            btnFilter = new Button();
             panel1.SuspendLayout();
             tableLayoutPanel1.SuspendLayout();
             tableLayoutPanel2.SuspendLayout();
@@ -63,8 +67,12 @@
             panel2.SuspendLayout();
             panel4.SuspendLayout();
             tableLayoutPanel4.SuspendLayout();
+            panel10.SuspendLayout();
+            panel9.SuspendLayout();
+            panel8.SuspendLayout();
             panel3.SuspendLayout();
             panel5.SuspendLayout();
+            panel7.SuspendLayout();
             panel6.SuspendLayout();
             tableLayoutPanel5.SuspendLayout();
             SuspendLayout();
@@ -228,24 +236,51 @@
             tableLayoutPanel4.RowStyles.Add(new RowStyle(SizeType.Percent, 22.0588226F));
             tableLayoutPanel4.Size = new Size(776, 68);
             tableLayoutPanel4.TabIndex = 0;
+            tableLayoutPanel4.Paint += tableLayoutPanel4_Paint;
             // 
             // panel10
             // 
-            panel10.BackColor = SystemColors.AppWorkspace;
+            panel10.BackColor = SystemColors.Control;
+            panel10.Controls.Add(lblNormal);
             panel10.Dock = DockStyle.Fill;
             panel10.Location = new Point(568, 20);
             panel10.Name = "panel10";
             panel10.Size = new Size(34, 29);
             panel10.TabIndex = 6;
             // 
+            // lblNormal
+            // 
+            lblNormal.AutoSize = true;
+            lblNormal.Dock = DockStyle.Fill;
+            lblNormal.Font = new Font("Arial", 12F, FontStyle.Regular, GraphicsUnit.Point, 163);
+            lblNormal.Location = new Point(0, 0);
+            lblNormal.Name = "lblNormal";
+            lblNormal.Size = new Size(21, 23);
+            lblNormal.TabIndex = 8;
+            lblNormal.Text = "0";
+            lblNormal.TextAlign = ContentAlignment.MiddleCenter;
+            // 
             // panel9
             // 
             panel9.BackColor = Color.FromArgb(255, 255, 129);
+            panel9.Controls.Add(lblWarning);
             panel9.Dock = DockStyle.Fill;
             panel9.Location = new Point(427, 20);
             panel9.Name = "panel9";
             panel9.Size = new Size(43, 29);
             panel9.TabIndex = 6;
+            // 
+            // lblWarning
+            // 
+            lblWarning.AutoSize = true;
+            lblWarning.Dock = DockStyle.Fill;
+            lblWarning.Font = new Font("Arial", 12F, FontStyle.Regular, GraphicsUnit.Point, 163);
+            lblWarning.Location = new Point(0, 0);
+            lblWarning.Name = "lblWarning";
+            lblWarning.Size = new Size(21, 23);
+            lblWarning.TabIndex = 7;
+            lblWarning.Text = "0";
+            lblWarning.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // label3
             // 
@@ -280,17 +315,30 @@
             label5.Name = "label5";
             label5.Size = new Size(70, 35);
             label5.TabIndex = 4;
-            label5.Text = "維修中 Đang sửa chữa:";
+            label5.Text = "運行中 Đang hoạt động:";
             label5.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // panel8
             // 
             panel8.BackColor = Color.FromArgb(252, 127, 128);
+            panel8.Controls.Add(lblOverWarning);
             panel8.Dock = DockStyle.Fill;
             panel8.Location = new Point(289, 20);
             panel8.Name = "panel8";
             panel8.Size = new Size(40, 29);
             panel8.TabIndex = 5;
+            // 
+            // lblOverWarning
+            // 
+            lblOverWarning.AutoSize = true;
+            lblOverWarning.Dock = DockStyle.Fill;
+            lblOverWarning.Font = new Font("Arial", 12F, FontStyle.Regular, GraphicsUnit.Point, 163);
+            lblOverWarning.Location = new Point(0, 0);
+            lblOverWarning.Name = "lblOverWarning";
+            lblOverWarning.Size = new Size(21, 23);
+            lblOverWarning.TabIndex = 7;
+            lblOverWarning.Text = "0";
+            lblOverWarning.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // panel3
             // 
@@ -317,11 +365,23 @@
             // 
             // panel7
             // 
+            panel7.Controls.Add(flowLayoutPanel1);
             panel7.Dock = DockStyle.Fill;
             panel7.Location = new Point(0, 68);
             panel7.Name = "panel7";
+            panel7.Padding = new Padding(10, 0, 10, 0);
             panel7.Size = new Size(776, 156);
             panel7.TabIndex = 1;
+            // 
+            // flowLayoutPanel1
+            // 
+            flowLayoutPanel1.AutoScroll = true;
+            flowLayoutPanel1.AutoSize = true;
+            flowLayoutPanel1.Dock = DockStyle.Fill;
+            flowLayoutPanel1.Location = new Point(10, 0);
+            flowLayoutPanel1.Name = "flowLayoutPanel1";
+            flowLayoutPanel1.Size = new Size(756, 156);
+            flowLayoutPanel1.TabIndex = 0;
             // 
             // panel6
             // 
@@ -344,10 +404,10 @@
             tableLayoutPanel5.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 8.629441F));
             tableLayoutPanel5.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 100F));
             tableLayoutPanel5.Controls.Add(btnListDetail, 1, 1);
-            tableLayoutPanel5.Controls.Add(btnFilter, 2, 1);
             tableLayoutPanel5.Controls.Add(btnSearch, 5, 1);
             tableLayoutPanel5.Controls.Add(btnReload, 6, 1);
             tableLayoutPanel5.Controls.Add(txtSearch, 4, 1);
+            tableLayoutPanel5.Controls.Add(btnFilter, 2, 1);
             tableLayoutPanel5.Dock = DockStyle.Fill;
             tableLayoutPanel5.Location = new Point(0, 0);
             tableLayoutPanel5.Name = "tableLayoutPanel5";
@@ -372,21 +432,7 @@
             btnListDetail.TabIndex = 0;
             btnListDetail.Text = "明細表 Danh sách chi tiết";
             btnListDetail.UseVisualStyleBackColor = false;
-            // 
-            // btnFilter
-            // 
-            btnFilter.BackColor = SystemColors.Control;
-            btnFilter.Dock = DockStyle.Fill;
-            btnFilter.FlatAppearance.BorderSize = 0;
-            btnFilter.FlatStyle = FlatStyle.Popup;
-            btnFilter.Font = new Font("Arial", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 163);
-            btnFilter.Location = new Point(247, 15);
-            btnFilter.Margin = new Padding(5);
-            btnFilter.Name = "btnFilter";
-            btnFilter.Size = new Size(71, 40);
-            btnFilter.TabIndex = 1;
-            btnFilter.Text = "篩選 Lọc";
-            btnFilter.UseVisualStyleBackColor = false;
+            btnListDetail.Click += btnListDetail_Click;
             // 
             // btnSearch
             // 
@@ -402,6 +448,7 @@
             btnSearch.TabIndex = 2;
             btnSearch.Text = "搜尋 Tìm";
             btnSearch.UseVisualStyleBackColor = false;
+            btnSearch.Click += btnSearch_Click;
             // 
             // btnReload
             // 
@@ -417,6 +464,7 @@
             btnReload.Size = new Size(39, 40);
             btnReload.TabIndex = 3;
             btnReload.UseVisualStyleBackColor = false;
+            btnReload.Click += btnReload_Click;
             // 
             // txtSearch
             // 
@@ -427,6 +475,22 @@
             txtSearch.Name = "txtSearch";
             txtSearch.Size = new Size(181, 41);
             txtSearch.TabIndex = 4;
+            // 
+            // btnFilter
+            // 
+            btnFilter.BackColor = SystemColors.Control;
+            btnFilter.Dock = DockStyle.Fill;
+            btnFilter.FlatAppearance.BorderSize = 0;
+            btnFilter.FlatStyle = FlatStyle.Popup;
+            btnFilter.Font = new Font("Arial", 13.2000008F, FontStyle.Regular, GraphicsUnit.Point, 163);
+            btnFilter.Location = new Point(247, 15);
+            btnFilter.Margin = new Padding(5);
+            btnFilter.Name = "btnFilter";
+            btnFilter.Size = new Size(71, 40);
+            btnFilter.TabIndex = 1;
+            btnFilter.Text = "篩選 Lọc";
+            btnFilter.UseVisualStyleBackColor = false;
+            btnFilter.Click += btnFilter_Click;
             // 
             // HomePage
             // 
@@ -440,6 +504,7 @@
             Name = "HomePage";
             Text = "HomePage";
             WindowState = FormWindowState.Maximized;
+            Load += HomePage_Load;
             panel1.ResumeLayout(false);
             tableLayoutPanel1.ResumeLayout(false);
             tableLayoutPanel2.ResumeLayout(false);
@@ -450,8 +515,16 @@
             panel4.ResumeLayout(false);
             tableLayoutPanel4.ResumeLayout(false);
             tableLayoutPanel4.PerformLayout();
+            panel10.ResumeLayout(false);
+            panel10.PerformLayout();
+            panel9.ResumeLayout(false);
+            panel9.PerformLayout();
+            panel8.ResumeLayout(false);
+            panel8.PerformLayout();
             panel3.ResumeLayout(false);
             panel5.ResumeLayout(false);
+            panel7.ResumeLayout(false);
+            panel7.PerformLayout();
             panel6.ResumeLayout(false);
             tableLayoutPanel5.ResumeLayout(false);
             tableLayoutPanel5.PerformLayout();
@@ -487,5 +560,9 @@
         private TextBox txtSearch;
         private Label label1;
         private Label label6;
+        private FlowLayoutPanel flowLayoutPanel1;
+        private Label lblOverWarning;
+        private Label lblWarning;
+        private Label lblNormal;
     }
 }

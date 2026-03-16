@@ -50,7 +50,7 @@
             label12 = new Label();
             label13 = new Label();
             txtFac = new TextBox();
-            txtUserName = new TextBox();
+            txtFullName = new TextBox();
             txtMachineID = new TextBox();
             txtUserID = new TextBox();
             btnSave = new Button();
@@ -251,7 +251,7 @@
             tableLayoutPanel5.Controls.Add(label12, 3, 3);
             tableLayoutPanel5.Controls.Add(label13, 3, 4);
             tableLayoutPanel5.Controls.Add(txtFac, 2, 2);
-            tableLayoutPanel5.Controls.Add(txtUserName, 4, 1);
+            tableLayoutPanel5.Controls.Add(txtFullName, 4, 1);
             tableLayoutPanel5.Controls.Add(txtMachineID, 4, 2);
             tableLayoutPanel5.Controls.Add(txtUserID, 2, 1);
             tableLayoutPanel5.Controls.Add(btnSave, 4, 5);
@@ -373,6 +373,7 @@
             // 
             txtFac.BackColor = SystemColors.Control;
             txtFac.Dock = DockStyle.Fill;
+            txtFac.Enabled = false;
             txtFac.Font = new Font("Segoe UI", 13F);
             txtFac.Location = new Point(354, 125);
             txtFac.Margin = new Padding(10, 25, 10, 10);
@@ -380,21 +381,23 @@
             txtFac.Size = new Size(24, 36);
             txtFac.TabIndex = 11;
             // 
-            // txtUserName
+            // txtFullName
             // 
-            txtUserName.BackColor = SystemColors.Control;
-            txtUserName.Dock = DockStyle.Fill;
-            txtUserName.Font = new Font("Segoe UI", 13F);
-            txtUserName.Location = new Point(440, 45);
-            txtUserName.Margin = new Padding(10, 25, 10, 10);
-            txtUserName.Name = "txtUserName";
-            txtUserName.Size = new Size(25, 36);
-            txtUserName.TabIndex = 12;
+            txtFullName.BackColor = SystemColors.Control;
+            txtFullName.Dock = DockStyle.Fill;
+            txtFullName.Enabled = false;
+            txtFullName.Font = new Font("Segoe UI", 13F);
+            txtFullName.Location = new Point(440, 45);
+            txtFullName.Margin = new Padding(10, 25, 10, 10);
+            txtFullName.Name = "txtFullName";
+            txtFullName.Size = new Size(25, 36);
+            txtFullName.TabIndex = 12;
             // 
             // txtMachineID
             // 
             txtMachineID.BackColor = SystemColors.Control;
             txtMachineID.Dock = DockStyle.Fill;
+            txtMachineID.Enabled = false;
             txtMachineID.Font = new Font("Segoe UI", 13F);
             txtMachineID.Location = new Point(440, 125);
             txtMachineID.Margin = new Padding(10, 25, 10, 10);
@@ -412,6 +415,7 @@
             txtUserID.Name = "txtUserID";
             txtUserID.Size = new Size(24, 36);
             txtUserID.TabIndex = 10;
+            txtUserID.KeyDown += txtUserID_KeyDown;
             // 
             // btnSave
             // 
@@ -430,11 +434,11 @@
             btnSave.TabIndex = 18;
             btnSave.Text = "儲存 Lưu";
             btnSave.UseVisualStyleBackColor = false;
-            btnSave.MouseClick += btnSave_MouseClick;
+            btnSave.Click += btnSave_Click;
             // 
             // tdpThayCayChi
             // 
-            tdpThayCayChi.CalendarFont = new Font("Segoe UI", 11F);
+            tdpThayCayChi.CalendarFont = new Font("Segoe UI", 13F);
             tdpThayCayChi.CalendarMonthBackground = SystemColors.Control;
             tdpThayCayChi.CustomFormat = "dd/mm/yyy";
             tdpThayCayChi.Dock = DockStyle.Fill;
@@ -444,10 +448,11 @@
             tdpThayCayChi.Name = "tdpThayCayChi";
             tdpThayCayChi.Size = new Size(24, 27);
             tdpThayCayChi.TabIndex = 19;
+            tdpThayCayChi.ValueChanged += tdpThayCayChi_ValueChanged;
             // 
             // dtpThayOngChi
             // 
-            dtpThayOngChi.CalendarFont = new Font("Segoe UI", 11F);
+            dtpThayOngChi.CalendarFont = new Font("Segoe UI", 13F);
             dtpThayOngChi.CalendarMonthBackground = SystemColors.Control;
             dtpThayOngChi.CustomFormat = "dd/mm/yyy";
             dtpThayOngChi.Dock = DockStyle.Fill;
@@ -457,11 +462,13 @@
             dtpThayOngChi.Name = "dtpThayOngChi";
             dtpThayOngChi.Size = new Size(24, 27);
             dtpThayOngChi.TabIndex = 20;
+            dtpThayOngChi.ValueChanged += dtpThayOngChi_ValueChanged;
             // 
             // txttToiHanCayChi
             // 
             txttToiHanCayChi.BackColor = SystemColors.Control;
             txttToiHanCayChi.Dock = DockStyle.Fill;
+            txttToiHanCayChi.Enabled = false;
             txttToiHanCayChi.Font = new Font("Segoe UI", 13F);
             txttToiHanCayChi.Location = new Point(440, 205);
             txttToiHanCayChi.Margin = new Padding(10, 25, 10, 10);
@@ -473,6 +480,7 @@
             // 
             txtToiHanOngChi.BackColor = SystemColors.Control;
             txtToiHanOngChi.Dock = DockStyle.Fill;
+            txtToiHanOngChi.Enabled = false;
             txtToiHanOngChi.Font = new Font("Segoe UI", 13F);
             txtToiHanOngChi.Location = new Point(440, 285);
             txtToiHanOngChi.Margin = new Padding(10, 25, 10, 10);
@@ -532,6 +540,7 @@
             btnBack.TabIndex = 3;
             btnBack.Text = "返回 Quay lại";
             btnBack.UseVisualStyleBackColor = false;
+            btnBack.Click += btnBack_Click;
             // 
             // lblNameTW
             // 
@@ -610,7 +619,7 @@
         private Label label12;
         private Label label13;
         private TextBox txtFac;
-        private TextBox txtUserName;
+        private TextBox txtFullName;
         private TextBox txtMachineID;
         private TextBox txtThayCayChi;
         private TextBox txtThayOngChi;

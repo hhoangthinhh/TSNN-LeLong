@@ -38,9 +38,9 @@
             panel1 = new Panel();
             panel2 = new Panel();
             dataGridView1 = new DataGridView();
-            boPhan = new DataGridViewTextBoxColumn();
-            Xuong = new DataGridViewTextBoxColumn();
             colMachineID = new DataGridViewTextBoxColumn();
+            Xuong = new DataGridViewTextBoxColumn();
+            boPhan = new DataGridViewTextBoxColumn();
             NgayThayCayChi = new DataGridViewTextBoxColumn();
             NgayToiHan = new DataGridViewTextBoxColumn();
             NgayThayOngChi = new DataGridViewTextBoxColumn();
@@ -190,7 +190,7 @@
             // 
             dataGridView1.BackgroundColor = SystemColors.ControlLight;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { boPhan, Xuong, colMachineID, NgayThayCayChi, NgayToiHan, NgayThayOngChi, NgayToiHan2 });
+            dataGridView1.Columns.AddRange(new DataGridViewColumn[] { colMachineID, Xuong, boPhan, NgayThayCayChi, NgayToiHan, NgayThayOngChi, NgayToiHan2 });
             dataGridView1.Dock = DockStyle.Fill;
             dataGridView1.Location = new Point(0, 72);
             dataGridView1.Name = "dataGridView1";
@@ -198,13 +198,13 @@
             dataGridView1.Size = new Size(808, 263);
             dataGridView1.TabIndex = 1;
             // 
-            // boPhan
+            // colMachineID
             // 
-            boPhan.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            boPhan.HeaderText = "部門 Bộ Phận";
-            boPhan.MinimumWidth = 6;
-            boPhan.Name = "boPhan";
-            boPhan.ReadOnly = true;
+            colMachineID.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            colMachineID.HeaderText = "機台編號 Số máy";
+            colMachineID.MinimumWidth = 6;
+            colMachineID.Name = "colMachineID";
+            colMachineID.ReadOnly = true;
             // 
             // Xuong
             // 
@@ -214,13 +214,13 @@
             Xuong.Name = "Xuong";
             Xuong.ReadOnly = true;
             // 
-            // colMachineID
+            // boPhan
             // 
-            colMachineID.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            colMachineID.HeaderText = "機台編號 Số máy";
-            colMachineID.MinimumWidth = 6;
-            colMachineID.Name = "colMachineID";
-            colMachineID.ReadOnly = true;
+            boPhan.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            boPhan.HeaderText = "部門 Bộ Phận";
+            boPhan.MinimumWidth = 6;
+            boPhan.Name = "boPhan";
+            boPhan.ReadOnly = true;
             // 
             // NgayThayCayChi
             // 
@@ -312,6 +312,7 @@
             btnBack.TabIndex = 2;
             btnBack.Text = "返回 Quay lại";
             btnBack.UseVisualStyleBackColor = false;
+            btnBack.Click += btnBack_Click;
             // 
             // tableLayoutPanel6
             // 
@@ -388,9 +389,9 @@
         private Label label3;
         private Button btnBack;
         private DataGridView dataGridView1;
-        private DataGridViewTextBoxColumn boPhan;
-        private DataGridViewTextBoxColumn Xuong;
         private DataGridViewTextBoxColumn colMachineID;
+        private DataGridViewTextBoxColumn Xuong;
+        private DataGridViewTextBoxColumn boPhan;
         private DataGridViewTextBoxColumn NgayThayCayChi;
         private DataGridViewTextBoxColumn NgayToiHan;
         private DataGridViewTextBoxColumn NgayThayOngChi;

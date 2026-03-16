@@ -41,5 +41,33 @@ namespace TSNN_LeLong.Controller
 
             return null;
         }
+
+        public Users GetUserById(string userID)
+        {
+            using (SqlConnection conn = db.GetConnection())
+            {
+                conn.Open();
+
+                string query = "SELECT * FROM Users WHERE userID = @userID";
+
+                SqlCommand cmd = new SqlCommand(query, conn);
+                cmd.Parameters.AddWithValue("@userID", userID);
+
+                SqlDataReader reader = cmd.ExecuteReader();
+
+                if (reader.Read())
+                {
+                    return new Users
+                    {
+                        UserID = reader["userID"].ToString(),
+                        UserName = reader["userName"].ToString(),
+                        FullName = reader["fullName"].ToString(),
+                        Roles = Convert.ToInt32(reader["roles"])
+                    };
+                }
+            }
+
+            return null;
+        }
     }
 }

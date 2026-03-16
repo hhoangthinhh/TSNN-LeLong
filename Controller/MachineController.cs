@@ -47,5 +47,37 @@ namespace TSNN_LeLong.Controller
 
             return list;
         }
+
+        public Machine GetMachineByID(string machineID)
+        {
+            Machine machine = new Machine();
+
+            using (SqlConnection conn = db.GetConnection())
+            {
+                conn.Open();
+
+                string query = "SELECT * FROM Machine WHERE machineID=@machineID";
+
+                SqlCommand cmd = new SqlCommand(query, conn);
+                cmd.Parameters.AddWithValue("@machineID", machineID);
+
+                SqlDataReader reader = cmd.ExecuteReader();
+
+                while (reader.Read())
+                {
+                    machine = new Machine
+                    {
+                        MachineID = reader["machineID"].ToString(),
+                        MachineName = reader["machineName"].ToString(),
+                        ChargingRodTypeID = (int)reader["chargingRodTypeID"],
+                        Loca = reader["loca"].ToString(),
+                        Sta = (int)reader["sta"],
+                        Descript = reader["descript"].ToString()
+                    };
+                }
+            }
+
+            return machine;
+        }
     }
 }

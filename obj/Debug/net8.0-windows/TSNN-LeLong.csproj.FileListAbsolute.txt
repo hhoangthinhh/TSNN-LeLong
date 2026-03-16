@@ -50,8 +50,10 @@ D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\bin\Debug\net8.0-windows\runti
 D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
 D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN-LeLong.csproj.AssemblyReference.cache
 D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN_LeLong.Properties.Resources.resources
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN_LeLong.View.Filter.resources
 D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN_LeLong.View.HomePage.resources
 D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN_LeLong.View.ListDetail.resources
+D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN_LeLong.View.MachineCard.resources
 D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN_LeLong.View.UpdateChagerInfo.resources
 D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN-LeLong.csproj.GenerateResource.cache
 D:\University\Subjects\HK2 25-26\TSNN\TSNN-LeLong\obj\Debug\net8.0-windows\TSNN-LeLong.GeneratedMSBuildEditorConfig.editorconfig

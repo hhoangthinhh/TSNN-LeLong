@@ -11,12 +11,12 @@ INSERT INTO  Machine(machineID, machineName, chargingRodTypeID, loca, sta, descr
 ('H5', N'Máy sạc điện hóa thành', 5, N'Xưởng H', 1, N'Máy hoạt động');
 
 INSERT INTO MachineItem (machineID, itemName, maintainanceCycle, lastMaintenanceDate, nextMaintenanceDate) VALUES
-('H1', N'Ống chì', 180, '2025-01-01', '2025-04-01'),
-('H1', N'Cây chì', 90, '2025-02-01', '2025-05-01'),
-('H2', N'Ống chì', 180, '2025-01-15', '2025-04-15'),
-('H3', N'Cây chì', 90, '2025-02-10', '2025-05-10'),
-('H4', N'Ống chì', 180, '2025-03-01', '2025-06-01'),
-('H4', N'Cây chì', 90, '2025-02-10', '2025-05-10');
+('H1', 1, 180, '2025-01-01', '2025-04-01'),
+('H1', 2, 90, '2025-02-01', '2025-05-01'),
+('H2', 1, 180, '2025-01-15', '2025-04-15'),
+('H3', 2, 90, '2025-02-10', '2025-05-10'),
+('H4', 1, 180, '2025-03-01', '2025-06-01'),
+('H4', 2, 90, '2025-02-10', '2025-05-10');
 
 INSERT INTO Users (userID, userName, pass, fullName, roles, sta) VALUES
 ('U01', 'tech01', '123456', N'Nguyễn Văn Nam', 1, 1),
@@ -34,3 +34,11 @@ INSERT INTO MaintenanceHistory (itemID, userID, maintenanceDate, maintencanceCon
 (5, 'U05', '2025-03-20', N'Thay ống chì do hỏng', N'Hoàn thành');
 
 select * from Machine
+
+select * from MachineItem
+
+delete from MachineItem
+delete from Machine
+delete from ChargingRodType
+delete from MaintenanceHistory
+delete from Users

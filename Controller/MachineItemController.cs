@@ -76,8 +76,46 @@ namespace TSNN_LeLong.Controller
                     list.Add(item);
                 }
             }
-            MessageBox.Show(list.Count.ToString());
             return list;
+        }
+        public bool UpdateMachineItems(List<MachineItem> items)
+        {
+            using (SqlConnection conn = db.GetConnection())
+            {
+                conn.Open();
+
+                SqlTransaction transaction = conn.BeginTransaction();
+
+                try
+                {
+                    foreach (var item in items)
+                    {
+                        string query = @"UPDATE MachineItem
+                                 SET lastMaintenanceDate = @lastDate,
+                                     nextMaintenanceDate = @nextDate
+                                 WHERE machineID = @machineID AND itemName = @itemName";
+
+                        SqlCommand cmd = new SqlCommand(query, conn, transaction);
+
+                        cmd.Parameters.AddWithValue("@lastDate", item.LastMaintenanceDate);
+                        cmd.Parameters.AddWithValue("@nextDate", item.NextMaintenanceDate);
+                        cmd.Parameters.AddWithValue("@machineID", item.MachineID);
+                        cmd.Parameters.AddWithValue("@itemName", item.ItemName);
+
+                        cmd.ExecuteNonQuery();
+                        MessageBox.Show("kkkk");
+                    }
+
+                    transaction.Commit();
+                    return true;
+                }
+                catch
+                {
+                    transaction.Rollback();
+                    MessageBox.Show("vailon");
+                    return false;
+                }
+            }
         }
     }
 }

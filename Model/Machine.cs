@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace TSNN_LeLong.Model
 {
-    internal class Machine
+    public class Machine
     {
         public string MachineID { get; set; }
 
